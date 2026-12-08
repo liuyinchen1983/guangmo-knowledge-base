@@ -1,0 +1,34 @@
+# 运行与验证产物
+__pycache__/
+*.py[cod]
+_probe/
+_tmp_*/
+data/
+*.log
+
+# 本机数据目录（默认在项目内，也可在 config.toml 改到仓库之外）
+/知识库数据/
+/content/
+/topics/
+/backups/
+/exports/
+
+# 私有配置与凭据
+config.toml
+llm.toml
+.env
+*.key
+*.pem
+
+# 开发探针、本地样例与第三方候选（含真实文章片段/公众号标识）
+_scripts/
+_vendor_candidates/
+tests/
+
+# 大体积模型、预合成语音与成片（不随源码分发）
+src/guangmo/web/static/avatar/models/
+src/guangmo/web/static/avatar/voice/
+*.mp4
+*.wav
+*.vrm
+*.glb

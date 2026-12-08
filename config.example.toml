@@ -1,0 +1,27 @@
+# 复制为 config.toml 后填写自己的公众号信息。
+# config.toml 已被 .gitignore 排除，不会进入公开仓库。
+
+[app]
+name = "广莫知识库"
+account_name = "你的公众号名称"
+# 数据目录；相对路径按项目根目录解析。默认在项目内，也可改到仓库之外。
+data_dir = "知识库数据"
+host = "127.0.0.1"
+port = 8771
+
+[weixin]
+# 公众号文章链接中的 __biz 参数
+biz = "你的公众号__biz"
+# 公众号合集 id，例如文章合集链接里的 album_id
+album_id = "你的合集id"
+# 从这一天开始收录（含当天）
+since = "2026-11-05"
+auto_sync = true
+# 每周一 10:00 完整采集一次（0=周一 … 6=周日）；
+# 服务每次启动也会立即采集一次，补上关机期间的新文章。
+sync_weekday = 0
+sync_time = "10:00"
+# 已入库文章在这个天数内每天复查一次正文变化
+refresh_days = 7
+# 每篇正文之间的抓取间隔（秒），放慢以避开微信验证
+article_delay = 4.0
