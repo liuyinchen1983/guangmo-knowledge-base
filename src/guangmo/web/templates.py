@@ -263,7 +263,11 @@ def library_page(stats: dict[str, Any], months: list[dict[str, Any]],
             params["q"] = keyword
         if page > 1:
             params["page"] = page
-        params.update({k: v for k, v in changes.items() if v is not None})
+        for key, value in changes.items():
+            if value is None:
+                params.pop(key, None)
+            else:
+                params[key] = value
         query = urlencode(params)
         return "/" + (f"?{query}" if query else "")
 
